@@ -1,0 +1,5 @@
+<map id="construct_confusion_matrix" name="construct_confusion_matrix">
+<area shape="rect" id="Node000001" title="Constrói a matriz de confusão a partir de rótulos e predições." alt="" coords="237,5,389,45"/>
+<area shape="rect" id="Node000002" href="$matrix_8c.html#af11c0dec15593e10be05f429ab0ccc1f" title="Constrói a matriz de confusão a partir de scores e um limiar." alt="" coords="5,13,189,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,28,190,28,190,23,223,23"/>
+</map>

@@ -1,0 +1,244 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EvalC: Referência do Arquivo src/matrix.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">EvalC
+   </div>
+   <div id="projectbrief">Avaliação de modelos de classificação em C</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência do Arquivo matrix.c</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementação da matriz de confusão.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &lt;math.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="evalc_8h_source.html">evalc.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para matrix.c:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="matrix_8c__incl.svg" width="359" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="matrix_8c_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a0029cae26f909d765c1d527523ca68a5" id="r_a0029cae26f909d765c1d527523ca68a5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="matrix_8c.html#a0029cae26f909d765c1d527523ca68a5">construct_confusion_matrix</a> (struct <a class="el" href="structconstruct__matrix.html">construct_matrix</a> *args)</td></tr>
+<tr class="memdesc:a0029cae26f909d765c1d527523ca68a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constrói a matriz de confusão a partir de rótulos e predições.  <br /></td></tr>
+<tr class="separator:a0029cae26f909d765c1d527523ca68a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af11c0dec15593e10be05f429ab0ccc1f" id="r_af11c0dec15593e10be05f429ab0ccc1f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="matrix_8c.html#af11c0dec15593e10be05f429ab0ccc1f">confusion_matrix_scores</a> (struct <a class="el" href="structconfusion__matrix__scores.html">confusion_matrix_scores</a> *args)</td></tr>
+<tr class="memdesc:af11c0dec15593e10be05f429ab0ccc1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constrói a matriz de confusão a partir de scores e um limiar.  <br /></td></tr>
+<tr class="separator:af11c0dec15593e10be05f429ab0ccc1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b9385d077d00cfb4366668fb339a4d9" id="r_a9b9385d077d00cfb4366668fb339a4d9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="matrix_8c.html#a9b9385d077d00cfb4366668fb339a4d9">print_confusion_matrix</a> (struct <a class="el" href="structconfusion__matrix.html">confusion_matrix</a> c)</td></tr>
+<tr class="memdesc:a9b9385d077d00cfb4366668fb339a4d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime a matriz de confusão na saída padrão.  <br /></td></tr>
+<tr class="separator:a9b9385d077d00cfb4366668fb339a4d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Implementação da matriz de confusão. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="matrix_8c_source.html">matrix.c</a>.</p>
+</div><h2 class="groupheader">Funções</h2>
+<a id="af11c0dec15593e10be05f429ab0ccc1f" name="af11c0dec15593e10be05f429ab0ccc1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af11c0dec15593e10be05f429ab0ccc1f">&#9670;&#160;</a></span>confusion_matrix_scores()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int <a class="el" href="structconfusion__matrix__scores.html">confusion_matrix_scores</a> </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structconfusion__matrix__scores.html">confusion_matrix_scores</a> *&#160;</td>
+          <td class="paramname"><em>args</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constrói a matriz de confusão a partir de scores e um limiar. </p>
+<p>A predição é positiva quando score &gt;= threshold. Aloca um vetor temporário de n inteiros, liberado antes do retorno. </p><dl class="section warning"><dt>Aviso</dt><dd><a class="el" href="neuron_8h.html#a6f632ac92560da17cb2536edc2830579" title="Classifica um score.">classify()</a> usa &gt;, e não &gt;=. Com score igual ao limiar, as duas funções discordam. </dd></dl>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">args</td><td>Entradas e ponteiro para a matriz de saída. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores Retornados</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">1</td><td>Sucesso. </td></tr>
+    <tr><td class="paramname">0</td><td>Ponteiro nulo, n igual a zero, limiar não finito ou fora de [0, 1], score não finito, rótulo inválido ou falha de alocação. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="matrix_8c_source.html#l00051">51</a> do arquivo <a class="el" href="matrix_8c_source.html">matrix.c</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="evalc_8h_source.html#l00027">construct_matrix::c</a>, <a class="el" href="evalc_8h_source.html#l00039">confusion_matrix_scores::c</a>, <a class="el" href="matrix_8c_source.html#l00012">construct_confusion_matrix()</a>, <a class="el" href="evalc_8h_source.html#l00042">confusion_matrix_scores::n</a>, <a class="el" href="evalc_8h_source.html#l00041">confusion_matrix_scores::scores</a>, <a class="el" href="evalc_8h_source.html#l00043">confusion_matrix_scores::threshold</a>, <a class="el" href="evalc_8h_source.html#l00029">construct_matrix::y_pred</a> e <a class="el" href="evalc_8h_source.html#l00040">confusion_matrix_scores::y_true</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="matrix_8c_af11c0dec15593e10be05f429ab0ccc1f_cgraph.svg" width="395" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0029cae26f909d765c1d527523ca68a5" name="a0029cae26f909d765c1d527523ca68a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0029cae26f909d765c1d527523ca68a5">&#9670;&#160;</a></span>construct_confusion_matrix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int construct_confusion_matrix </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structconstruct__matrix.html">construct_matrix</a> *&#160;</td>
+          <td class="paramname"><em>args</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constrói a matriz de confusão a partir de rótulos e predições. </p>
+<p>Todos os valores são validados antes da escrita: em caso de falha, a matriz de saída não é alterada. </p><dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">args</td><td>Entradas e ponteiro para a matriz de saída. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores Retornados</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">1</td><td>Sucesso. </td></tr>
+    <tr><td class="paramname">0</td><td>Ponteiro nulo, n igual a zero ou valor diferente de 0 e 1. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="matrix_8c_source.html#l00012">12</a> do arquivo <a class="el" href="matrix_8c_source.html">matrix.c</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="evalc_8h_source.html#l00027">construct_matrix::c</a>, <a class="el" href="evalc_8h_source.html#l00018">confusion_matrix::fn</a>, <a class="el" href="evalc_8h_source.html#l00017">confusion_matrix::fp</a>, <a class="el" href="evalc_8h_source.html#l00030">construct_matrix::n</a>, <a class="el" href="evalc_8h_source.html#l00016">confusion_matrix::tn</a>, <a class="el" href="evalc_8h_source.html#l00015">confusion_matrix::tp</a>, <a class="el" href="evalc_8h_source.html#l00029">construct_matrix::y_pred</a> e <a class="el" href="evalc_8h_source.html#l00028">construct_matrix::y_true</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="matrix_8c_source.html#l00051">confusion_matrix_scores()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="matrix_8c_a0029cae26f909d765c1d527523ca68a5_icgraph.svg" width="395" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a9b9385d077d00cfb4366668fb339a4d9" name="a9b9385d077d00cfb4366668fb339a4d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b9385d077d00cfb4366668fb339a4d9">&#9670;&#160;</a></span>print_confusion_matrix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void print_confusion_matrix </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structconfusion__matrix.html">confusion_matrix</a>&#160;</td>
+          <td class="paramname"><em>c</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime a matriz de confusão na saída padrão. </p>
+<p>Linhas são as classes reais; colunas, as preditas. </p><dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">c</td><td>Matriz a imprimir. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="matrix_8c_source.html#l00099">99</a> do arquivo <a class="el" href="matrix_8c_source.html">matrix.c</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="evalc_8h_source.html#l00027">construct_matrix::c</a>, <a class="el" href="evalc_8h_source.html#l00018">confusion_matrix::fn</a>, <a class="el" href="evalc_8h_source.html#l00017">confusion_matrix::fp</a>, <a class="el" href="evalc_8h_source.html#l00016">confusion_matrix::tn</a> e <a class="el" href="evalc_8h_source.html#l00015">confusion_matrix::tp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8c_source.html#l00015">main()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="matrix_8c_a9b9385d077d00cfb4366668fb339a4d9_icgraph.svg" width="286" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

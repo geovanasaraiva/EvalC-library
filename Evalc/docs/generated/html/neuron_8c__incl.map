@@ -1,0 +1,9 @@
+<map id="examples/neuron.c" name="examples/neuron.c">
+<area shape="rect" id="Node000001" title="Implementação do neurônio de exemplo." alt="" coords="58,5,205,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,73,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,33,67,72,63,68,115,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="98,79,165,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="134,31,134,65,129,65,129,31"/>
+<area shape="rect" id="Node000004" href="$neuron_8h.html" title="Neurônio de exemplo com ativação sigmoide." alt="" coords="189,79,268,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="149,29,203,68,200,72,145,33"/>
+</map>

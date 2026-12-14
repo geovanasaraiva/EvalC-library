@@ -1,0 +1,21 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title="Executa o neurônio nas quatro entradas da porta AND e imprime as métricas." alt="" coords="5,156,60,181"/>
+<area shape="rect" id="Node000002" href="$metrics_8c.html#ad2d17dbcd404f95a9e6dab2d1f1163e6" title="Calcula a acurácia: (TP + TN) / (TP + TN + FP + FN)." alt="" coords="154,5,234,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="35,155,59,99,80,67,106,40,140,24,142,28,110,44,84,71,64,102,40,157"/>
+<area shape="rect" id="Node000003" href="$neuron_8c.html#a6f632ac92560da17cb2536edc2830579" title="Classifica um score." alt="" coords="159,55,229,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="43,154,70,126,107,97,144,79,147,84,109,102,74,130,47,158"/>
+<area shape="rect" id="Node000004" href="$metrics_8c.html#aa413830c9ed5369c264592c5e4154057" title="Calcula o F1&#45;score, média harmônica de precision() e recall()." alt="" coords="155,156,233,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="60,166,142,166,142,171,60,171"/>
+<area shape="rect" id="Node000005" href="$metrics_8c.html#a8813830d500e837727aa8a0a195b2ac4" title="Calcula a precisão: TP / (TP + FP)." alt="" coords="328,131,409,156"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="59,155,107,141,162,134,218,132,315,136,314,141,218,138,163,140,109,146,61,160"/>
+<area shape="rect" id="Node000006" href="$metrics_8c.html#a09d0dd3f0b9dca057f3cad734783a8f3" title="Calcula a revocação: TP / (TP + FN)." alt="" coords="339,193,398,219"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="61,176,109,190,167,198,226,203,326,205,326,210,226,208,166,204,107,195,60,182"/>
+<area shape="rect" id="Node000007" href="$neuron_8c.html#a97ca3ac6436b23416b42d08475ce3764" title="Calcula sigmoid(bias + soma de weights[i] * inputs[i])." alt="" coords="125,257,263,283"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="47,180,74,208,109,236,138,250,136,255,107,240,70,212,43,183"/>
+<area shape="rect" id="Node000009" href="$matrix_8c.html#a9b9385d077d00cfb4366668fb339a4d9" title="Imprime a matriz de confusão na saída padrão." alt="" coords="108,307,280,332"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="40,181,64,235,84,267,110,293,117,298,114,303,106,297,80,270,59,238,35,183"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="233,160,314,148,315,154,233,166"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="234,174,327,194,326,200,233,179"/>
+<area shape="rect" id="Node000008" href="$neuron_8c.html#aa924e8c95bc498ebc9f8e08a0c491e7c" title="Função logística 1 / (1 + e^&#45;x)." alt="" coords="331,257,406,283"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="264,267,318,267,318,273,264,273"/>
+</map>

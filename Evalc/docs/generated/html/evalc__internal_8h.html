@@ -1,0 +1,249 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EvalC: Referência do Arquivo include/evalc_internal.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">EvalC
+   </div>
+   <div id="projectbrief">Avaliação de modelos de classificação em C</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Estruturas de Dados</a> &#124;
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência do Arquivo evalc_internal.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>API de análise interna: ativações, contribuições e margem de decisão.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="evalc__internal_8h__dep__incl.svg" width="188" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="evalc__internal_8h_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Estruturas de Dados</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structweights.html">weights</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Argumentos de <a class="el" href="evalc__internal_8h.html#a92a49b25c3f7248c8ba009bc33adcfce" title="Calcula contributions[i] = inputs[i] * weights[i].">calculate_weight_contributions()</a>.  <a href="structweights.html#details">Mais...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structactivation__stats.html">activation_stats</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estatísticas produzidas por <a class="el" href="evalc__internal_8h.html#a4b1195ec5771492511102ce8e94e0203" title="Calcula estatísticas e frequência de ativação.">analyze_activations()</a>.  <a href="structactivation__stats.html#details">Mais...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structactivation.html">activation</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Argumentos de <a class="el" href="evalc__internal_8h.html#a4b1195ec5771492511102ce8e94e0203" title="Calcula estatísticas e frequência de ativação.">analyze_activations()</a>.  <a href="structactivation.html#details">Mais...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a4b1195ec5771492511102ce8e94e0203" id="r_a4b1195ec5771492511102ce8e94e0203"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="evalc__internal_8h.html#a4b1195ec5771492511102ce8e94e0203">analyze_activations</a> (struct <a class="el" href="structactivation.html">activation</a> *act)</td></tr>
+<tr class="memdesc:a4b1195ec5771492511102ce8e94e0203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula estatísticas e frequência de ativação.  <br /></td></tr>
+<tr class="separator:a4b1195ec5771492511102ce8e94e0203"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a92a49b25c3f7248c8ba009bc33adcfce" id="r_a92a49b25c3f7248c8ba009bc33adcfce"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="evalc__internal_8h.html#a92a49b25c3f7248c8ba009bc33adcfce">calculate_weight_contributions</a> (struct <a class="el" href="structweights.html">weights</a> *w)</td></tr>
+<tr class="memdesc:a92a49b25c3f7248c8ba009bc33adcfce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula contributions[i] = inputs[i] * weights[i].  <br /></td></tr>
+<tr class="separator:a92a49b25c3f7248c8ba009bc33adcfce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad84fd52e64297662d8b6970289788b31" id="r_ad84fd52e64297662d8b6970289788b31"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="evalc__internal_8h.html#ad84fd52e64297662d8b6970289788b31">decision_margin</a> (double score, double threshold)</td></tr>
+<tr class="memdesc:ad84fd52e64297662d8b6970289788b31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula a distância |score - threshold|.  <br /></td></tr>
+<tr class="separator:ad84fd52e64297662d8b6970289788b31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>API de análise interna: ativações, contribuições e margem de decisão. </p>
+<p>Apesar do sufixo "internal", as funções são chamadas pelo usuário da biblioteca. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="evalc__internal_8h_source.html">evalc_internal.h</a>.</p>
+</div><h2 class="groupheader">Funções</h2>
+<a id="a4b1195ec5771492511102ce8e94e0203" name="a4b1195ec5771492511102ce8e94e0203"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b1195ec5771492511102ce8e94e0203">&#9670;&#160;</a></span>analyze_activations()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int analyze_activations </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structactivation.html">activation</a> *&#160;</td>
+          <td class="paramname"><em>act</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcula estatísticas e frequência de ativação. </p>
+<p>Usa o algoritmo de Welford, em uma única passagem. O desvio-padrão é o populacional (divide por n). Um valor é ativo quando é estritamente maior que o limiar. Em caso de falha, as estatísticas não são alteradas. </p><dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">act</td><td>Ativações, limiar e ponteiro para a saída. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores Retornados</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">1</td><td>Sucesso. </td></tr>
+    <tr><td class="paramname">0</td><td>Ponteiro nulo, n igual a zero, valor não finito ou overflow. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="internal__analisys_8c_source.html#l00011">11</a> do arquivo <a class="el" href="internal__analisys_8c_source.html">internal_analisys.c</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="evalc__internal_8h_source.html#l00030">activation_stats::activation_frequency</a>, <a class="el" href="evalc__internal_8h_source.html#l00037">activation::activations</a>, <a class="el" href="evalc__internal_8h_source.html#l00029">activation_stats::active_count</a>, <a class="el" href="evalc__internal_8h_source.html#l00027">activation_stats::max</a>, <a class="el" href="evalc__internal_8h_source.html#l00025">activation_stats::mean</a>, <a class="el" href="evalc__internal_8h_source.html#l00026">activation_stats::min</a>, <a class="el" href="evalc__internal_8h_source.html#l00039">activation::n</a>, <a class="el" href="evalc__internal_8h_source.html#l00038">activation::stats</a>, <a class="el" href="evalc__internal_8h_source.html#l00028">activation_stats::stddev</a> e <a class="el" href="evalc__internal_8h_source.html#l00040">activation::threshold</a>.</p>
+
+</div>
+</div>
+<a id="a92a49b25c3f7248c8ba009bc33adcfce" name="a92a49b25c3f7248c8ba009bc33adcfce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92a49b25c3f7248c8ba009bc33adcfce">&#9670;&#160;</a></span>calculate_weight_contributions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int calculate_weight_contributions </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structweights.html">weights</a> *&#160;</td>
+          <td class="paramname"><em>w</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcula contributions[i] = inputs[i] * weights[i]. </p>
+<p>Todos os produtos são validados antes da escrita: em caso de falha, o vetor de saída não é alterado. </p><dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">w</td><td>Vetores de entrada e de saída. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores Retornados</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">1</td><td>Sucesso. </td></tr>
+    <tr><td class="paramname">0</td><td>Ponteiro nulo, n igual a zero, valor não finito ou produto não finito. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="internal__analisys_8c_source.html#l00081">81</a> do arquivo <a class="el" href="internal__analisys_8c_source.html">internal_analisys.c</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="evalc__internal_8h_source.html#l00017">weights::contributions</a>, <a class="el" href="evalc__internal_8h_source.html#l00015">weights::inputs</a>, <a class="el" href="evalc__internal_8h_source.html#l00018">weights::n</a> e <a class="el" href="evalc__internal_8h_source.html#l00016">weights::weights</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="evalc__internal_8h_a92a49b25c3f7248c8ba009bc33adcfce_cgraph.svg" width="415" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ad84fd52e64297662d8b6970289788b31" name="ad84fd52e64297662d8b6970289788b31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad84fd52e64297662d8b6970289788b31">&#9670;&#160;</a></span>decision_margin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double decision_margin </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>score</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>threshold</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcula a distância |score - threshold|. </p>
+<p>O resultado não indica de que lado do limiar o score está. Os argumentos não são validados: NaN se propaga para o resultado. </p><dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">score</td><td>Score do modelo. </td></tr>
+    <tr><td class="paramname">threshold</td><td>Limiar de decisão. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Margem de decisão. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="internal__analisys_8c_source.html#l00110">110</a> do arquivo <a class="el" href="internal__analisys_8c_source.html">internal_analisys.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

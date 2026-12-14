@@ -1,0 +1,7 @@
+<map id="f1_score" name="f1_score">
+<area shape="rect" id="Node000001" title="Calcula o F1&#45;score, média harmônica de precision() e recall()." alt="" coords="5,31,83,56"/>
+<area shape="rect" id="Node000002" href="$metrics_8c.html#a8813830d500e837727aa8a0a195b2ac4" title="Calcula a precisão: TP / (TP + FP)." alt="" coords="131,5,212,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="82,33,117,26,118,31,83,38"/>
+<area shape="rect" id="Node000003" href="$metrics_8c.html#a09d0dd3f0b9dca057f3cad734783a8f3" title="Calcula a revocação: TP / (TP + FN)." alt="" coords="142,55,201,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="83,48,129,57,128,62,82,53"/>
+</map>
