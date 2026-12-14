@@ -5,6 +5,7 @@
 
 #include "evalc.h"
 
+/*Comparing true and predicted labels to fill the confusion matrix*/
 int construct_confusion_matrix(struct construct_matrix *args) {
 
     if (args == NULL || args->c == NULL ||
@@ -44,6 +45,7 @@ int construct_confusion_matrix(struct construct_matrix *args) {
     return 1;
 }
 
+/*construct a confusion matrix from the scores*/
 int confusion_matrix_scores(struct confusion_matrix_scores *args) {
 
     if (args == NULL || args->c == NULL ||
@@ -92,6 +94,7 @@ int confusion_matrix_scores(struct confusion_matrix_scores *args) {
     return result;
 }
 
+/*Print confusion matrix*/
 void print_confusion_matrix(struct confusion_matrix c) {
     printf("\n");
     printf("             CONFUSION MATRIX\n\n");
