@@ -6,6 +6,7 @@
 
 int main(void) {
 
+    /*input values*/
     double inputs[4][2] = {
         {0, 0},
         {0, 1},
@@ -13,14 +14,18 @@ int main(void) {
         {1, 1}
     };
 
+    /*weights aand bias values*/
     double weights[] = {2.0, 2.0};
     double bias = -3.0;
 
+    /*true values that neuron should predict*/
     int y_true[] = {0, 0, 0, 1};
 
+    /*scores and theshold values*/
     double scores[4];
     double threshold = 0.5;
 
+    /*loop through the input values and make predictions*/
     for (unsigned int i = 0; i < 4; i++) {
 
         struct neuron n = {
@@ -38,6 +43,7 @@ int main(void) {
                classify(scores[i], threshold));
     }
 
+    /*Initialize confusion matrix*/
     struct confusion_matrix cm;
 
     struct confusion_matrix_scores args = {
@@ -53,6 +59,7 @@ int main(void) {
         return 1;
     }
 
+    /*print results*/
     print_confusion_matrix(cm);
 
     printf("\nClassification Metrics\n");
