@@ -1,6 +1,7 @@
 
 #include "evalc.h"
 
+/*Calculate accuracy function*/
 double accuracy(struct confusion_matrix c) {
 
     double total = (double)c.tp + c.tn + c.fp + c.fn;
@@ -12,6 +13,7 @@ double accuracy(struct confusion_matrix c) {
     return ((double)c.tp + c.tn) / total;
 }
 
+/*Calculate precision function*/
 double precision(struct confusion_matrix c) {
 
     double total_positive = (double)c.tp + c.fp;
@@ -23,6 +25,7 @@ double precision(struct confusion_matrix c) {
     return (double)c.tp / total_positive;
 }
 
+/*Calculate recall function*/
 double recall(struct confusion_matrix c) {
 
     double total_real_positive = (double)c.tp + c.fn;
@@ -34,6 +37,7 @@ double recall(struct confusion_matrix c) {
     return (double)c.tp / total_real_positive;
 }
 
+/*Calculate F1-score function*/
 double f1_score(struct confusion_matrix c) {
 
     double p = precision(c);
