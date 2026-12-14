@@ -4,6 +4,7 @@
 
 #include "evalc_internal.h"
 
+/*Analyze neuron activations with Welford algorithm*/
 int analyze_activations(struct activation *act) {
 
     if (act == NULL || act->activations == NULL ||
@@ -74,6 +75,7 @@ int analyze_activations(struct activation *act) {
     return 1;
 }
 
+/*Calculate weight contributions*/
 int calculate_weight_contributions(struct weights *w) {
 
     if (w == NULL || w->inputs == NULL ||
@@ -103,6 +105,7 @@ int calculate_weight_contributions(struct weights *w) {
     return 1;
 }
 
+/*Calculate decision margin*/
 double decision_margin(double score, double threshold) {
     return fabs(score - threshold);
 }
