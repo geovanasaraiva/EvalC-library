@@ -34,3 +34,5 @@ In addition to traditional evaluation metrics, the project also provides functio
 - **Activation Frequency:** proportion of activation values that exceed a given threshold.
 - **Weight Contributions:** calculation of the individual contribution of each weight in relation to its corresponding input.
 - **Decision Margin:** distance between the model's output score and the classification threshold.
+
+Complete documentation: https://geovanasaraiva.github.io/EvalC-library/
